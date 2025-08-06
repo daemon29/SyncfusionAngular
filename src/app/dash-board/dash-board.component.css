@@ -1,0 +1,21 @@
+#predefine_dashboard {
+  display: block;
+}
+
+#predefine_dashboard .header-border {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  border-top: 5px solid #2684ff;
+}
+
+#predefine_dashboard .e-panel .e-panel-container .e-panel-content {
+  vertical-align: middle;
+  font-size: 15px;
+  font-size: 15px;
+  font-weight: 500;
+  color: rgba(0, 0, 0, 0.61);
+  text-align: center;
+  padding: 10px;
+}

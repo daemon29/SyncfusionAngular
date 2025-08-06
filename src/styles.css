@@ -1,1 +1,10 @@
-/* You can add global styles to this file, and also import other style files */
+@import '@syncfusion/ej2-base/styles/fluent2.css';
+@import '@syncfusion/ej2-buttons/styles/fluent2.css';
+@import '@syncfusion/ej2-popups/styles/fluent2.css';
+@import '@syncfusion/ej2-notifications/styles/fluent2.css';
+@import '@syncfusion/ej2-layouts/styles/fluent2.css';
+@import '@syncfusion/ej2-icons/styles/fluent2.css';
+@import '../node_modules/@syncfusion/ej2-angular-notifications/styles/fluent2.css';
+@import '@syncfusion/ej2-inputs/styles/fluent2.css';
+@import '../node_modules/@syncfusion/ej2-angular-inputs/styles/fluent2.css';
+@import "../node_modules/@syncfusion/ej2-angular-layouts/styles/fluent2.css";
